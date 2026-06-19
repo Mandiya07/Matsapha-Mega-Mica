@@ -1,0 +1,12 @@
+{
+  "name": "Matsapha Mega Mica",
+  "description": "The premier digital contracting and retail hardware destination for Eswatini. Featuring professional estimators, instant quotation tools, and a comprehensive building catalog.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
